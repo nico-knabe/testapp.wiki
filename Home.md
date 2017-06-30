@@ -1,3 +1,3 @@
 Welcome to the testapp wiki!
 
-[relative](../spring-boot-reference.pdf)
+[relative](../blob/master/spring-boot-reference.pdf)
